@@ -1,0 +1,1 @@
+Notes about Reia, my ideas and so on.
