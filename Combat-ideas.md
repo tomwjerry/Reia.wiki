@@ -6,3 +6,8 @@ As you collect the shards, you can level up the related aspect. Likely at some k
 
 When you start, you will get four abilities straight of the bat. It is not beginner abilities, and it is almost possible to beat the entire game with those abilities. Yet, you probably at some point, want to try something different.
 
+First of all, there are four ability slots, I am slightly unsure of the exact details, but each slot is of different type. This mean that only certain abilities fit in this slot.
+
+For example, ultimate ability, you likely only can have one. The ultimate ability is strongest in the game, but recharges slowly. Power ability is also powerful (duh) and need some time to recharge, but more faster than ultimate. Next is quick abilities, they can be for example block, parry, heal, different attacks, shoot a different spell or even swap weapons.
+
+Next limitation is related to weapons. Certain abilities might requires a certain weapon. Other abilities are alround. Specially, the ultimate ability likely requires a certain weapon, since it is a very iconic skill.
