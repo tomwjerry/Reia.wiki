@@ -15,9 +15,14 @@ Next limitation is related to weapons. Certain abilities might requires a certai
 Weapons
 
 The following weapons from top of my head:
+
 1H Sword - fast, aggressive
 2H Sword - slow, tanky, hits hard
+
 Spear - longer reach, defensive, parry other weapons
+
 Bow - ranged, slow, likely needs a second weapon/skill
+
 Catalyst - magic, medium range, medium fast
+
 Instrument - healing
